@@ -46,3 +46,4 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Where Things Stand: status.md
+  - Repositories: repositories.md

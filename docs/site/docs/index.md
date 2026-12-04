@@ -69,3 +69,8 @@ renderer is being replaced.
 
 See [Where Things Stand](status.md) for the current state of each tool and
 links to the epic, its specification, and its plan.
+
+## Repositories
+
+[Repositories](repositories.md) lists every repository of the organization,
+generated from the organization's repository lists when the site is built.
